@@ -4,7 +4,7 @@ import seaborn as sns
 
 # 1. Carregar os dados
 # Certifique-se de que o arquivo 'diamonds.csv' está na mesma pasta do código
-df = pd.read_csv('diamonds.csv')
+df = pd.read_csv('Base_diamonds/diamonds.csv')
 
 # 2. Configurar o tema visual do Seaborn
 sns.set_theme(style="whitegrid")

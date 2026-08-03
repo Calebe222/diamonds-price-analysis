@@ -5,7 +5,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import r2_score, mean_absolute_error
 
 # --- 1. CARREGAR E LIMPAR DADOS ---
-df = pd.read_csv('diamonds.csv')
+df = pd.read_csv('Base_diamonds/diamonds.csv')
 if 'Unnamed: 0' in df.columns:
     df = df.drop(columns=['Unnamed: 0'])
 df = df.drop_duplicates()

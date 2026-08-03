@@ -6,7 +6,8 @@ Projeto de análise exploratória de dados (EDA) do dataset **Diamonds**, utiliz
 
 ```
 diamonds.csv/
-├── diamonds.csv         # Dataset com dados dos diamantes
+├── Base_diamonds/
+│   └── diamonds.csv     # Dataset com dados dos diamantes
 ├── main.py              # Script principal de análise exploratória (EDA)
 ├── limpeza_dados.py     # Script de limpeza e validação dos dados
 ├── modelo_ml.py         # Treinamento e avaliação do modelo de ML

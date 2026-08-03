@@ -1,7 +1,7 @@
 import pandas as pd
 
 # 1. Carregar dataset
-df = pd.read_csv('diamonds.csv')
+df = pd.read_csv('Base_diamonds/diamonds.csv')
 
 # Remover coluna de índice antigo se existir
 if 'Unnamed: 0' in df.columns:
